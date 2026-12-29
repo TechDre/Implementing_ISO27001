@@ -1,9 +1,9 @@
-# implementing ISO 27001- checklist for small business
+# Implementing ISO 27001 checklist for small businesses
 Implementing ISO 27001 requires careful planning and execution to ensure a comprehensive security management system deployment. Here's a checklist to guide you through the process:
 
 # Senior Management Support:
 
-Step 1: Gain commitment from senior management for the implementation of ISO 27001.
+Step 1: Gain senior management commitment to implement ISO 27001.
 Step 2: Allocate necessary resources, including budget and personnel, for the implementation.
 Step 3: Establish an Information Security Management Team:
 Step 4: Form a cross-functional team with representatives from different departments.
@@ -11,7 +11,7 @@ Step 5: Assign roles and responsibilities within the team.
 
 # Scope Definition:
 Step 6: Define the scope of the ISMS (Information Security Management System) implementation.
-Step 7: Identify and document the boundaries of the information security management system.
+Step 7: Identify and document the ISMS boundaries.
 
 # Risk Assessment and Treatment:
 Step 8: Conduct a comprehensive risk assessment of information assets.
@@ -23,7 +23,7 @@ Step 11: Develop and document Information Security Policies based on the organiz
 Step 12: Ensure policies are communicated, understood, and enforced throughout the organization.
 
 # Asset Management:
-Step 13: Identify information assets and classify them by their sensitivity and critical level.
+Step 13: Identify information assets and classify them by their sensitivity and criticality level.
 Step 14: Implement processes for asset management throughout the lifecycle.
 
 # Access Control:
@@ -42,7 +42,7 @@ Step 20: Develop business continuity and disaster recovery plans to ensure the o
 
 # Supplier Relationships:
 Step 21: Assess and manage risks associated with third-party suppliers and service providers.
-Step 22: Establish an contractual agreements that addresses information security requirements.
+Step 22: Establish contractual agreements that address information security requirements.
 
 # Monitoring and Measurement:
 Step 23: Implement processes to monitor, measure, and evaluate the effectiveness of information security controls.
